@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#2563eb" />
+    <meta name="description" content="Track hockey expenses, budgets and payment plans for each player." />
+    <meta property="og:title" content="Hockey Budget" />
+    <meta property="og:description" content="Track hockey expenses, budgets, payment plans and hotel stays for each player. Free and private." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/icon-512.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Hockey Budget" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>Hockey Budget</title>
+    <script>
+      // The install manifest only works once the app is hosted; opened from a folder, the browser blocks it with an error.
+      if (location.protocol !== 'file:') {
+        const manifest = document.createElement('link');
+        manifest.rel = 'manifest';
+        manifest.href = 'manifest.webmanifest';
+        document.head.appendChild(manifest);
+      }
+    </script>
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <!-- Loaded early so the saved theme, font and colors apply before the first paint. -->
+    <script src="js/utils.js"></script>
+    <script src="js/theme.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="app">
+      <aside class="sidebar" aria-label="Main">
+        <a class="brand" href="#/dashboard">
+          <span class="brand-logo" id="brand-logo"></span>
+          <span class="brand-name" id="brand-name">Hockey Budget</span>
+        </a>
+        <nav class="nav" id="nav" aria-label="Main navigation"></nav>
+        <div class="sidebar-footer" id="sidebar-footer"></div>
+      </aside>
+
+      <div class="main">
+        <header class="topbar" id="topbar"></header>
+        <main class="content" id="main" tabindex="-1">
+          <noscript>
+            <div class="banner danger">This app needs JavaScript. Please turn it on in your browser and reload the page.</div>
+          </noscript>
+        </main>
+      </div>
+    </div>
+
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Main navigation"></nav>
+    <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+    <script src="js/vendor/chart.umd.min.js"></script>
+    <script src="js/calc.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/sample.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/charts.js"></script>
+    <script src="js/forms.js"></script>
+    <script src="js/pages/dashboard.js"></script>
+    <script src="js/pages/players.js"></script>
+    <script src="js/pages/expenses.js"></script>
+    <script src="js/pages/plans.js"></script>
+    <script src="js/pages/years.js"></script>
+    <script src="js/pages/travel.js"></script>
+    <script src="js/pages/settings.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
